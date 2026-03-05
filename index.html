@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="x-UA-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$ohan.Dev</title>
+
+     <!--customs css-->
+    <link rel="stylesheet" href="style.css" />
+
+
+    <!-- mobile number accurate -->
+     <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css"/>
+
+    <!--box icons-->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  
+    <!-- EmailJS CDN -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+
+   
+  </head>
+  <body>
+    <!-- ===== LOGO LOADER ===== -->
+<div id="preloader">
+  <div class="logo-loader">
+    <img src="photo/my logo.png" alt="Logo">
+    <div class="loading-bar"></div>
+  </div>
+</div>
+    <!--header design-->
+    <header class="header">
+     <!--- <a href="#" class="logo">Sohan.Dev</a>---->
+     <a href="/">
+       <img src="photo/my logo.png" alt="$ohan's logo">
+       </a>
+      <i class="bx bx-menu" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!--home section design-->
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Sohan Mondal</h1>
+        <h3>And I'm a <span class="multiple-text"></span></h3>
+        <p class="fox">
+          I’m Sohan Mondal, a WordPress Developer with over 4 years of
+          experience in creating and customizing dynamic, user-friendly
+           websites.I specialize in building responsive WordPress themes,
+          optimizing site performance, and implementing effective SEO strategies
+          to improve search visibility. Currently, I’m expanding my skills by
+          learning HTML, CSS, and JavaScript to strengthen my front-end
+          development knowledge. I’m passionate about clean design, functional
+          layouts, and continuous learning to stay updated with
+          modern web trends.
+        </p>
+        <div class="btn-sci">
+          <div class="sci">
+            <a href="https://www.facebook.com/profile.php?id=61553346070356"><i class="bx bxl-facebook"></i></a>
+            <a href="https://www.instagram.com/soh_an_1900/?hl=en"><i class="bx bxl-instagram"></i></a>
+            <a href="https://github.com/sohanweb0913"><i class="bx bxl-github"></i></a>
+            <a href="https://www.linkedin.com/in/sohan-mondal-338aa2386?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="bx bxl-linkedin"></i></a>
+          </div>
+          <a href="#" class="btn" onclick="startDownload(event)">Download CV</a>
+        </div>
+        <p id="timer"></p>
+      </div>
+
+      <div class="home-img">
+        <div class="img-box">
+          <div class="img-item">
+            <img src="photo/my-photo0913.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--about section-->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="photo/my protfolio.png" alt="" />
+      </div>
+
+      <div class="about-content">
+        <h2 class="heading">About <span>Me</span></h2>
+        <h3>WordPress Developer!</h3>
+        <p>
+          I’m a creative web developer who loves blending design and technology
+          to build beautiful, fast, and interactive websites. Every project I
+          work on is driven by innovation and attention todetail.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </section>
+
+
+
+    <!-- skill section -->
+     <section class="skills" id="skills">
+        <h2 class="heading">My&nbsp;<span>Skills</span></h2>
+        
+        <div class="skills-row">
+            <div class="skills-column">
+                <h3 class="title">Coding Skills</h3>
+
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress">
+                            <h3>HTML <span>75%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+
+
+                        <div class="progress">
+                            <h3>CSS <span>55%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+
+                        
+
+                        <div class="progress">
+                            <h3>JavaScript <span>35%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+                        
+                        <div class="progress">
+                            <h3>Chat Gpt <span>100%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+                    </div>
+                     
+                </div>
+            </div>
+
+
+            <!-- skilla 2 -->
+             <div class="skills-column">
+                <h3 class="title">Professional Skills</h3>
+
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress">
+                            <h3>Web Design or Development <span>95%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+
+
+                        <div class="progress">
+                            <h3>UI/UX Design <span>50%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+
+                        
+
+                        <div class="progress">
+                            <h3>WordPress Developer <span>95%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+                        
+                        <div class="progress">
+                            <h3>Seo Marketing <span>65%</span></h3>
+                            <div class="bar"><span></span></div>
+                        </div>
+                    </div>
+                     
+                </div>
+            </div>
+        </div>
+     </section>
+
+
+
+    <!--service-section-->
+    <section class="services" id="services">
+      <h2 class="headings">My <span>Services</span></h2>
+
+      <div class="services-container">
+        <!--1st-->
+        <div class="services-box">
+          <i class="bx bx-code-alt"></i>
+          <h3>Web Developer</h3>
+          <p>
+            Aspiring web developer learning HTML, CSS, and JavaScript.
+            Passionate about creating responsive, modern websites and growing
+            WordPress development skills.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+
+        <!--2nd-->
+        <div class="services-box">
+          <i class="bx bx-paint"></i>
+          <h3>Graphics Designer</h3>
+          <p>
+            I’m a creative graphic designer passionate about visual
+            storytelling, skilled in Photoshop, Illustrator, Canva, and crafting
+            eye-catching, modern designs.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <!--3rd-->
+        <div class="services-box">
+          <i class="bx bxs-bar-chart-alt-2"></i>
+          <h3>Digital Marketing</h3>
+          <p>
+            I’m a digital marketing enthusiast skilled in SEO, social media,
+            content creation, and online campaigns, passionate about driving
+            growth.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+       
+    <!----portfolio section design -->
+    <section class="portfolio" id="portfolio">
+      <h2 class="heading">Latest <span>Project</span></h2>
+
+      <div class="Portfolio-container">
+          <div class="Portfolio-Box">
+            <img src="photo/portfolio1.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>Web design combines creativity and technology to build visually appealing, functional, and user-friendly websites for different audiences.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+           <div class="Portfolio-Box">
+            <img src="photo/portfolio2.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>A good web design improves user experience by ensuring easy navigation, fast loading speed, and clear content presentation.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+           <div class="Portfolio-Box">
+            <img src="photo/portfolio3.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>Responsive web design makes websites adapt smoothly to mobile phones, tablets, and desktop devices of different screen sizes.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+           <div class="Portfolio-Box">
+            <img src="photo/portfolio4.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>Modern web design focuses on minimal layouts, attractive color combinations, readable typography, and interactive elements for engagement.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+           <div class="Portfolio-Box">
+            <img src="photo/portfolio5.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>Effective web design also considers accessibility standards so that all users, including people with disabilities, can browse comfortably.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+           <div class="Portfolio-Box">
+            <img src="photo/portfolio6.jpg" alt="">
+            <div class="Portfolio-Layer">
+                <h4>Web Design</h4>
+                <p>A professional web designer uses HTML, CSS, and JavaScript to create dynamic, structured, and visually impressive websites.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+          </div>
+
+          
+      </div>
+    </section>
+
+
+    <!-- contact section design -->
+     <div class="contact"><h2 class="heading">Contact&nbsp;<span>Me!</span></h2></div>
+     <div class="contact-box" id="contact">
+
+       <!-- Background Video -->
+  <video autoplay muted loop playsinline class="bg-video">
+   <source src="video/Galaxy Eye Anime Girl 4k Live Wallpaper.mp4" type="video/mp4">
+  </video>
+      
+      <form id="contactForm">
+      <input type="text" name="name" placeholder="Enter Your Full Name">
+     <input type="email" name="email" placeholder="Enter your email" required autocomplete="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+      <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+
+      <input type="text" name="subject" class="s1984" id="320" placeholder="Subject">
+
+    <textarea name="message" placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="status"></p>
+</div>
+
+
+
+        
+    <!-- footer section -->
+      
+     <footer class="footer">
+        <div class="footer-text">
+          <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        </div>
+
+        <div class="footer-icontop">
+          <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+     </footer>
+
+      
+     <!-- 10 second download timer -->
+      <script>
+function startDownload(event) {
+  event.preventDefault(); // stop default click
+
+  const timerElement = document.getElementById("timer");
+  let timeLeft = 10;
+
+  timerElement.textContent = `Your download will start in ${timeLeft} seconds...`;
+
+  const countdown = setInterval(() => {
+    timeLeft--;
+    timerElement.textContent = `Your download will start in ${timeLeft} seconds...`;
+
+    if (timeLeft <= 0) {
+      clearInterval(countdown);
+      timerElement.textContent = "Your download has started!";
+
+      // create download link dynamically
+      const link = document.createElement("a");
+      link.href = "assets/pdf/Sohan_Mondal_WordPress_Developer_CV_Final.pdf";
+      link.download = "Sohan_Mondal_CV.pdf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+  }, 1000);
+}
+</script>
+
+
+
+
+      
+
+     <!-- scroll reveal -->
+
+     <script src="https://unpkg.com/scrollreveal"></script>
+
+     <!-- typed js -->
+      <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+
+
+ 
+<!-- mobile number accurate js -->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/utils.js"></script>
+
+<script>
+  const phoneInput = document.querySelector("#phone");
+
+  const iti = window.intlTelInput(phoneInput, {
+    initialCountry: "auto",
+    separateDialCode: true,
+    nationalMode: false,
+    utilsScript:
+      "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/utils.js",
+  });
+
+  // Prevent form submit if number invalid
+  phoneInput.form?.addEventListener("submit", function (e) {
+    if (!iti.isValidNumber()) {
+      e.preventDefault();
+      alert("Please enter a valid phone number");
+    }
+  });
+</script>
+
+
+<!-- tel -->
+    
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  emailjs.init("t3JtGO0lXCdlY-Ipg"); // তোমার Public Key
+
+  const form = document.getElementById("contactForm");
+  const status = document.getElementById("status");
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    status.innerHTML = "Sending...";
+
+    // Admin Email
+    emailjs.sendForm("service_si3c984","template_k8ubjit",form)
+    .then(function(){
+
+      // Auto Reply
+      return emailjs.sendForm("service_si3c984","template_uzf8w43",form);
+
+    })
+    .then(function(){
+
+      status.innerHTML = "✅ Message sent successfully!";
+      form.reset();
+
+    })
+    .catch(function(error){
+
+      console.error(error);
+      status.innerHTML = "❌ Failed!";
+    });
+
+  });
+
+});
+</script>
+
+
+
+
+   
+
+      
+
+
+
+    
+
+
+
+
+<script src="js/script.js"></script>
+
+  </body>
+</html>
